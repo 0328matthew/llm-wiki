@@ -7,7 +7,7 @@ created: 2026-09-22
 source_pdf: "https://drive.google.com/file/d/1w_bikxpAT_x8QGoeQxcTcC7o2xr3MM8L/view"
 ---
 
-**Related notes:** [[Fluid Mechanics]] · [[Bernoulli 방정식]] · [[Thermodynamics]]
+**Related notes:** [[Fluid Mechanics]] · [[Chap02 유체 정역학]] · [[Chap04 베르누이 방정식과 응용|Bernoulli 방정식]] · [[Thermodynamics]]
 
 > [!abstract]- 이 노트의 목차
 > - [[#1.1 유체와 연속체 가정]]

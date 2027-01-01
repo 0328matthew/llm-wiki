@@ -33,7 +33,7 @@ tags: [moc, curriculum]
 
 **기계공학**
 - [[Dynamics|동역학]] — 입자 운동과 뉴턴의 운동방정식
-- [[Fluid Mechanics|유체역학]] — 유체의 물성과 베르누이 방정식
+- [[Fluid Mechanics|유체역학]] — 유체 물성, 정역학과 운동학, 베르누이 방정식, 검사체적과 미분 해석
 - [[Applied Thermodynamics|응용열역학]] — 에너지 수지와 엑서지
 - [[Manufacturing Processes|기계공작법]] — 주조, 성형과 분말 야금
 - [[Electrical Engineering|전기전자공학개론]] — 등가회로, 교류와 페이저
