@@ -196,7 +196,7 @@ $$
 - [[Chap08 플라스틱 성형 공정]] — PIM의 사출 단계
 
 ## 참고와 원본
-- [원본 HTML 강의 덱](../../99-Attachments/Ch10_분말%20야금.html) — 본문 35장과 분말 특성 부록 11장을 27슬라이드로 통합한 자료. 그림·SEM 사진·발표자 노트는 원본에서 확인한다.
+- [원본 HTML 강의 덱](../../../99-Attachments/Ch10_분말%20야금.html) — 본문 35장과 분말 특성 부록 11장을 27슬라이드로 통합한 자료. 그림·SEM 사진·발표자 노트는 원본에서 확인한다.
 - M. P. Groover, *Introduction to Manufacturing Processes*, Wiley, 2012, Ch. 10 (강의용 한글 편집본).
 - 이 노트의 소절은 학습을 위한 재구성이며 교재 절 번호가 아니다. 위 슬라이드 번호는 제공 HTML 덱 기준이다.
 - 보충 영상: [Tooling U-SME — Powder Metallurgy](https://youtu.be/N4-kfSD6XJI).

@@ -14,24 +14,28 @@ llm-wiki/
 │   ├── 학기별 과목.base    학기별 자동 목록 (Obsidian Bases)
 │   ├── ME-MOC.md
 │   └── Math-MOC.md
-├── 20-ME/                   기계공학
-│   ├── Statics/             정역학
-│   ├── Dynamics/            동역학
-│   ├── Mechanical Vibration/ 기계진동
-│   ├── Thermodynamics/      열역학
-│   ├── AppliedThermodynamics/ 응용열역학
-│   ├── ElectricalEngineering/ 전기전자공학개론
-│   ├── EngineeringDrawing/  전산제도 및 형상모델링
-│   ├── Fluids/              유체역학
-│   ├── MechanicsOfMaterials/ 재료역학
-│   ├── Kinematics/          기구학
-│   ├── MaterialsScience/    재료공학
-│   ├── NuclearEngineering/  원자력공학
-│   └── ManufacturingProcesses/ 기계공작법
-├── 25-Math/                 응용수학
-│   ├── LinearAlgebra/       공학선형대수학
-│   ├── NumericalAnalysis/   수치해석
-│   └── DifferentialEquations/ 미분방정식
+├── 20-학기별 과목/
+│   ├── 1학년 2학기/
+│   │   └── Statics/                 정역학
+│   ├── 2학년 1학기/
+│   │   ├── DifferentialEquations/   공학미분방정식
+│   │   ├── MaterialsScience/        재료공학
+│   │   ├── MechanicsOfMaterials/    고체역학
+│   │   ├── NuclearEngineering/      원자력공학개론
+│   │   ├── NumericalAnalysis/       수치해석
+│   │   └── Thermodynamics/          열역학
+│   ├── 2학년 2학기/
+│   │   ├── AppliedThermodynamics/   응용열역학
+│   │   ├── Dynamics/                동역학
+│   │   ├── ElectricalEngineering/   전기전자공학개론
+│   │   ├── EngineeringDrawing/      전산제도 및 형상모델링
+│   │   ├── Fluids/                  유체역학
+│   │   ├── LinearAlgebra/           공학선형대수학
+│   │   └── ManufacturingProcesses/  기계공작법
+│   ├── 3학년 1학기/
+│   │   └── Mechanical Vibration/    기계진동
+│   └── 학기 미정/
+│       └── Kinematics/              기구학
 ├── 50-Daily/                Daily Notes (자동 생성)
 ├── 90-Templates/            note · concept · project · paper · daily
 ├── 99-Attachments/          이미지·PDF 첨부
@@ -40,9 +44,9 @@ llm-wiki/
 
 ## 학기별로 찾기
 
-Obsidian에서 `Home`의 학기를 누르면 [학기별 과목](00-Index/Semester-MOC.md)에서 바로 해당 학기로 이동한다. 노트는 기존 주제별 폴더에 보관한다.
+왼쪽 파일 탐색기에서 `20-학기별 과목 → 2학년 2학기 → Dynamics`처럼 학기를 먼저 선택한다. [학기별 과목](00-Index/Semester-MOC.md)에서 한국어 과목명으로 찾거나 [기계공학](00-Index/ME-MOC.md)과 [응용수학](00-Index/Math-MOC.md)에서 주제별로 찾을 수도 있다.
 
-새 과목을 추가할 때는 `20-ME/` 또는 `25-Math/` 아래의 **과목 허브** 맨 위 YAML에 다음 두 속성을 넣는다. 개별 강의 노트에는 넣지 않는다.
+새 과목은 `20-학기별 과목/<학기>/<과목>/`에 만든다. 예를 들어 `2학년 2학기/LinearAlgebra/`의 과목 허브에 다음 두 속성을 넣는다. 개별 강의 노트에는 넣지 않는다.
 
 ```yaml
 course_name: "공학선형대수학"
@@ -51,7 +55,7 @@ study_term: "2학년 2학기"
 
 - `study_term`은 `1학년 1학기`부터 `4학년 2학기`까지 같은 형식으로 쓴다. 근거가 부족하면 `학기 미정`으로 둔다. 강의 연도를 기록하는 기존 `semester` 속성은 그대로 둔다.
 - Obsidian의 Bases를 켜면 `학기별 과목.base`가 두 속성을 읽어 자동으로 분류한다. 과목명을 누르면 허브가 열린다.
-- 일반 문서에서도 찾을 수 있도록 `Semester-MOC.md`의 해당 학기에 `[[Linear Algebra|공학선형대수학]]`처럼 링크를 추가하고, 과목 허브에는 `[[Semester-MOC#2학년 2학기|2학년 2학기]]`처럼 돌아가는 링크를 단다. 학기를 바꿀 때도 두 링크를 함께 갱신한다.
+- 일반 문서에서도 찾을 수 있도록 `Semester-MOC.md`의 해당 학기에 `[[Linear Algebra|공학선형대수학]]`처럼 링크를 추가하고, 과목 허브에는 `[[Semester-MOC#2학년 2학기|2학년 2학기]]`처럼 돌아가는 링크를 단다. 학기를 바꿀 때는 과목 폴더를 옮기고 `study_term`과 두 링크를 함께 갱신한다.
 
 ## 다른 볼트로 옮겨간 주제
 

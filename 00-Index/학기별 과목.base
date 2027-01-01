@@ -2,9 +2,7 @@ filters:
   and:
     - 'file.ext == "md"'
     - 'file.hasProperty("course_name")'
-    - or:
-        - 'file.inFolder("20-ME")'
-        - 'file.inFolder("25-Math")'
+    - 'file.inFolder("20-학기별 과목")'
 formulas:
   course_link: 'file.asLink(note.course_name)'
 properties:
