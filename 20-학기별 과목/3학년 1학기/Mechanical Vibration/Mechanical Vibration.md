@@ -9,7 +9,7 @@ study_term: "3학년 1학기"
 
 # Mechanical Vibration — 기계진동
 
-⬅︎ [[ME-MOC]] · [[Semester-MOC#3학년 1학기|3학년 1학기]]
+**Related notes:** [[ME-MOC]] · [[Semester-MOC#3학년 1학기|3학년 1학기]]
 
 ## 강의 노트
 

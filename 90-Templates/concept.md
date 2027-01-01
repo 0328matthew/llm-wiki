@@ -1,33 +1,23 @@
 ---
-title: ""
+title: "{{title}}"
 tags: [concept]
-domain:        # LLM / ME / Math
-subject:       # 예: Statics, Transformer
-created: {{date:YYYY-MM-DD}}
+domain:
+subject:
+created: "{{date:YYYY-MM-DD}}"
 ---
 
+**Related notes:** [[]] · [[]]
+
 ## 정의
-> 한 줄로 정의.
 
-## 직관 (Intuition)
-- 비유 / 그림 / 일상 예시
+## 직관
 
-## 수식 / 정식 정의
-$$
+## 수식과 가정
 
-$$
+<!-- 독립 수식은 앞뒤의 $$를 각각 한 줄에 쓴다. -->
 
-## 핵심 가정·전제
-- 
+**Example:**
 
-## 예제
-1. 
-
-## 잘 헷갈리는 점
-- 
-
-## 관련 개념
-- [[]]
+## 자주 하는 실수
 
 ## 참고
-- 

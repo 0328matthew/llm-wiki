@@ -5,6 +5,8 @@ tags: [moc, home]
 
 # 🏠 LLM Wiki — Home
 
+**Related notes:** [[Semester-MOC|학기별 과목]] · [[ME-MOC|기계공학]] · [[Math-MOC|응용수학]]
+
 > 기계공학 학부생의 LLM × 공학 학습 위키.
 > 이 페이지가 모든 노트의 시작점.
 
@@ -26,15 +28,18 @@ tags: [moc, home]
 > 별도 리포지터리 **Programming Study** 로 옮겼습니다.
 
 ## 작업 공간
+
 - 📆 `50-Daily/` — 매일 학습 일지 (Daily Note)
 - 🧱 `90-Templates/` — 새 노트 시작 시 사용
 - 🖼️ `99-Attachments/` — 이미지·PDF 등 첨부
 
 ## 활용 방식
+
 1. **새 개념 학습** → 해당 MOC로 가서 폴더 안에 `[[새 노트]]` 추가 → `concept` 템플릿 적용
 2. **하루 한 줄이라도** → `50-Daily/`에 오늘 날짜 노트 (Daily Note 핫키)
 
 ## 워크플로우 단축키 (Obsidian 기본)
+
 - `Ctrl+N` — 새 노트
 - `Ctrl+O` — 빠른 전환 (Quick Switcher)
 - `Ctrl+P` — 명령 팔레트
@@ -42,6 +47,7 @@ tags: [moc, home]
 - `Ctrl+G` — 그래프 뷰
 
 ## Git 동기화
+
 - 다른 기기의 변경 사항 가져오기 → `Ctrl+P` → `Git: Pull`
 - `obsidian-git` 플러그인 설치돼 있음 → `Ctrl+P` → "Git: Commit all changes" / "Git: Push"
 - 또는 외부에서 `git add . && git commit -m "..." && git push`

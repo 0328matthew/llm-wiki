@@ -5,9 +5,9 @@ tags: [moc, me, mechanical-engineering]
 
 # ⚙️ Mechanical Engineering Map of Content
 
-> 학부 핵심 과목 + 인접 분야 노트의 허브. 각 과목 sub-MOC로 진입.
+**Related notes:** [[Home]] · [[Semester-MOC|학기별 과목]]
 
-⬅︎ [[Home]] · [[Semester-MOC|학기별 과목]]
+> 학부 핵심 과목 + 인접 분야 노트의 허브. 각 과목 sub-MOC로 진입.
 
 ## 4역학 (Four Mechanics)
 
@@ -26,6 +26,7 @@ tags: [moc, me, mechanical-engineering]
 - [[Manufacturing Processes]] — 기계공작법 · 공업 재료·재료 성질·주조 공정
 
 ## 2026년 2학기 강의 자료
+
 - [[Applied Thermodynamics]] — 응용열역학·엑서지 (기초 [[Thermodynamics]]와 별도)
 - [[Electrical Engineering]] — 전기전자공학개론·회로 해석
 - [[Engineering Drawing]] — 전산제도·투상·스케치
@@ -33,7 +34,9 @@ tags: [moc, me, mechanical-engineering]
 ## 응용수학 → [[Math-MOC]]
 
 ## 기계공학 × LLM 아이디어
+
 > 이런 걸 프로젝트로 만들어볼 수 있음
+
 - 📐 자유물체도(FBD) 설명 봇 — 문제 사진 → 풀이 단계 설명
 - 🔥 열역학 사이클 시뮬레이터 + LLM 해설
 - 🧪 재료물성 챗봇 (Fe-C 상태도, MIL-HDBK 데이터)
