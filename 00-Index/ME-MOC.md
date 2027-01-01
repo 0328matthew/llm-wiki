@@ -7,7 +7,7 @@ tags: [moc, me, mechanical-engineering]
 
 > 학부 핵심 과목 + 인접 분야 노트의 허브. 각 과목 sub-MOC로 진입.
 
-⬅︎ 돌아가기: [[Home]]
+⬅︎ [[Home]] · [[Semester-MOC|학기별 과목]]
 
 ## 4역학 (Four Mechanics)
 
@@ -19,6 +19,7 @@ tags: [moc, me, mechanical-engineering]
 
 ## 인접 과목
 
+- [[Mechanical Vibration]] — 기계진동 · 진동계 모델링, 감쇠, 조화운동과 조화해석
 - [[Kinematics]] — 기구학 · 4-bar, 캠, 기어, 자유도
 - [[Materials Science]] — 재료공학 · 결정·결함·강화·파괴·상태도
 - [[Nuclear Engineering]] — 원자력공학 · 노심물리·열수력·핵연료주기

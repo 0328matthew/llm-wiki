@@ -3,11 +3,13 @@ title: Materials Science (재료공학) — 과목 허브
 tags: [moc, me, materials-science]
 domain: ME
 subject: MaterialsScience
+course_name: "재료공학"
+study_term: "2학년 1학기"
 ---
 
 # Materials Science — 재료공학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > 재료의 **구조(원자·결정·미세조직)** 와 **성질(기계·열·전기)** 사이의 관계를 다루는 학문.
 > [[Mechanics of Materials|재료역학]]에서 가정하는 거동의 물리적 근거를 제공.

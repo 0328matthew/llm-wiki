@@ -3,11 +3,13 @@ title: Dynamics (동역학) — 과목 허브
 tags: [moc, me, dynamics]
 domain: ME
 subject: Dynamics
+course_name: "동역학"
+study_term: "2학년 2학기"
 ---
 
 # Dynamics — 동역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 시간에 따라 운동하는 입자·강체의 거동을 다루는 학문.
 > Newton 운동방정식 → 일·에너지 → 운동량 → 진동의 순으로 확장.

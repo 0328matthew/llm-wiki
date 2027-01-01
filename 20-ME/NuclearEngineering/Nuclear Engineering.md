@@ -3,11 +3,13 @@ title: Nuclear Engineering (원자력공학) — 과목 허브
 tags: [moc, me, nuclear-engineering]
 domain: ME
 subject: NuclearEngineering
+course_name: "원자력공학개론"
+study_term: "2학년 1학기"
 ---
 
 # Nuclear Engineering — 원자력공학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > 핵반응을 이용한 에너지 생산과 그 안전한 운용을 다루는 학문.
 > 핵물리 → 노심물리 → 원자력계통 → 열수력 → 핵연료주기.

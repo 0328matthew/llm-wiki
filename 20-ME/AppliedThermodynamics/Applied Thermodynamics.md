@@ -3,11 +3,13 @@ title: "Applied Thermodynamics (응용열역학)"
 tags: [moc, me, lecture]
 domain: ME
 subject: AppliedThermodynamics
+course_name: "응용열역학"
+study_term: "2학년 2학기"
 ---
 
 # Applied Thermodynamics — 응용열역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 기초 열역학의 에너지·엔트로피 수지에서 출발해 환경을 기준으로 한 일의 잠재력과 엑서지 파괴를 분석한다.
 

@@ -3,11 +3,13 @@ title: Statics (정역학) — 과목 허브
 tags: [moc, me, statics]
 domain: ME
 subject: Statics
+course_name: "정역학"
+study_term: "1학년 2학기"
 ---
 
 # Statics — 정역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#1학년 2학기|1학년 2학기]]
 
 > 강체의 평형 조건 ($\sum F = 0$, $\sum M = 0$) 으로부터 외력·반력·내력을 구하는 학문.
 > 4역학의 출발점이자 [[Mechanics of Materials|재료역학]]·[[Dynamics|동역학]]의 기초.

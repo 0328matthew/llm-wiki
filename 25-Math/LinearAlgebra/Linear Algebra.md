@@ -3,11 +3,13 @@ title: "Linear Algebra (공학선형대수학)"
 tags: [moc, math, lecture]
 domain: Math
 subject: LinearAlgebra
+course_name: "공학선형대수학"
+study_term: "2학년 2학기"
 ---
 
 # Linear Algebra — 공학선형대수학
 
-⬅︎ [[Math-MOC]]
+⬅︎ [[Math-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 연립방정식을 풀기 위한 행렬 계산에서 출발해 벡터공간, 선형변환, 고유값, 직교성과 응용까지 이어진다.
 

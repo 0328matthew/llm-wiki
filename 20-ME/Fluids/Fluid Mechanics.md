@@ -3,11 +3,13 @@ title: Fluid Mechanics (유체역학) — 과목 허브
 tags: [moc, me, fluids]
 domain: ME
 subject: Fluids
+course_name: "유체역학"
+study_term: "2학년 2학기"
 ---
 
 # Fluid Mechanics — 유체역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 정지/운동 상태의 유체(액체·기체)의 거동을 다루는 학문.
 > 정수역학 → Bernoulli → Navier–Stokes → 경계층·난류로 확장.

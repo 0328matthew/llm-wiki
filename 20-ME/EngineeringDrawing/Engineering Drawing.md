@@ -3,11 +3,13 @@ title: "Engineering Drawing (전산제도 및 형상모델링)"
 tags: [moc, me, lecture]
 domain: ME
 subject: EngineeringDrawing
+course_name: "전산제도 및 형상모델링"
+study_term: "2학년 2학기"
 ---
 
 # Engineering Drawing — 전산제도 및 형상모델링
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 제작·검사에 필요한 도면 정보를 선과 투상으로 표현하고, 스케치 실습에서 제약조건을 적용한다.
 

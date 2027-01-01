@@ -5,11 +5,13 @@ domain: ME
 subject: Thermodynamics
 textbook: "Cengel & Boles, Thermodynamics: An Engineering Approach, 10e"
 professor: 전충환 (PNU, PCERI)
+course_name: "열역학"
+study_term: "2학년 1학기"
 ---
 
 # Thermodynamics — 열역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > 에너지와 그 변환을 다루는 학문.
 > Cengel & Boles 10판 기반, 부산대 전충환 교수 강의 노트 모음.

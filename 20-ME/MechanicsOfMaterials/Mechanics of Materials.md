@@ -4,11 +4,13 @@ tags: [moc, me, solid-mechanics]
 domain: ME
 subject: SolidMechanics
 professor: 이태경 (PNU 기계공학부, 금속설계연구실)
+course_name: "고체역학"
+study_term: "2학년 1학기"
 ---
 
 # Mechanics of Materials — 재료역학 / 고체역학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > 다양한 하중(축·비틀림·굽힘)을 받는 고체의 **변형 거동**을 응력·변형률 관점에서 분석.
 > [[Statics|정역학]]의 평형 + 재료 거동(σ-ε).

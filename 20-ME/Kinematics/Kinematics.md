@@ -3,11 +3,13 @@ title: Kinematics (기구학) — 과목 허브
 tags: [moc, me, kinematics]
 domain: ME
 subject: Kinematics
+course_name: "기구학"
+study_term: "학기 미정"
 ---
 
 # Kinematics — 기구학
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#학기 미정|학기 미정]]
 
 > 힘은 고려하지 않고 **메커니즘의 운동 자체**(위치·속도·가속도, 자유도, 연쇄)를 다루는 학문.
 > [[Dynamics|동역학]]의 운동학 부분이 응용·확장된 형태.

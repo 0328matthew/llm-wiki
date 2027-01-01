@@ -7,7 +7,7 @@ tags: [moc, math]
 
 > 공학에 쓰이는 응용수학 노트의 허브.
 
-⬅︎ 돌아가기: [[Home]]
+⬅︎ [[Home]] · [[Semester-MOC|학기별 과목]]
 
 ## Linear Algebra — 공학선형대수학 → [[Linear Algebra]]
 > 위치: `25-Math/LinearAlgebra/` · 2026년 2학기 강의자료를 정의·식·예제·자주 하는 실수 중심으로 재구성

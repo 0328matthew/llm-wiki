@@ -3,11 +3,13 @@ title: "Electrical Engineering (전기전자공학개론)"
 tags: [moc, me, lecture]
 domain: ME
 subject: ElectricalEngineering
+course_name: "전기전자공학개론"
+study_term: "2학년 2학기"
 ---
 
 # Electrical Engineering — 전기전자공학개론
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > KCL·KVL을 이용한 회로 해석에서 출발해 등가회로와 페이저를 이용한 교류 해석으로 확장한다.
 

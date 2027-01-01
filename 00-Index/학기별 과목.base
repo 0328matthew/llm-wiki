@@ -1,0 +1,28 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.hasProperty("course_name")'
+    - or:
+        - 'file.inFolder("20-ME")'
+        - 'file.inFolder("25-Math")'
+formulas:
+  course_link: 'file.asLink(note.course_name)'
+properties:
+  formula.course_link:
+    displayName: 과목
+  note.study_term:
+    displayName: 학기
+  file.name:
+    displayName: 노트 이름
+views:
+  - type: table
+    name: 학기별 과목
+    groupBy:
+      property: note.study_term
+      direction: ASC
+    order:
+      - formula.course_link
+      - file.name
+    sort:
+      - property: note.course_name
+        direction: ASC

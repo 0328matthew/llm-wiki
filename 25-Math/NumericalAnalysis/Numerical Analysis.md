@@ -10,11 +10,13 @@ tags:
   - matlab
   - course-notes
   - mechanical-engineering
+course_name: "수치해석"
+study_term: "2학년 1학기"
 ---
 
 # 수치해석 (Numerical Analysis) — 2026
 
-⬅︎ [[Math-MOC]]
+⬅︎ [[Math-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > **Chapra의 *Applied Numerical Methods with MATLAB*** 기반 강의 노트.
 > 부산대학교 기계공학부 2학년 1학기 수치해석 과목 (2026 봄).

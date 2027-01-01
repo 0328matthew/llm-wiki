@@ -9,11 +9,13 @@ tags:
   - ode
   - course-notes
   - mechanical-engineering
+course_name: "공학미분방정식"
+study_term: "2학년 1학기"
 ---
 
 # 미분방정식 (Differential Equations)
 
-⬅︎ [[Math-MOC]]
+⬅︎ [[Math-MOC]] · [[Semester-MOC#2학년 1학기|2학년 1학기]]
 
 > **Zill, *A First Course in Differential Equations*** 기반 강의 노트.
 > 부산대학교 기계공학부 · 양민진 교수.

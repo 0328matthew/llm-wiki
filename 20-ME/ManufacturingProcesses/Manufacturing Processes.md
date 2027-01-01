@@ -3,11 +3,13 @@ title: Manufacturing Processes (기계공작법) — 과목 허브
 tags: [moc, me, manufacturing]
 domain: ME
 subject: ManufacturingProcesses
+course_name: "기계공작법"
+study_term: "2학년 2학기"
 ---
 
 # Manufacturing Processes — 기계공작법
 
-⬅︎ [[ME-MOC]]
+⬅︎ [[ME-MOC]] · [[Semester-MOC#2학년 2학기|2학년 2학기]]
 
 > 재료를 **원하는 형상과 성질의 부품으로 바꾸는 공정**을 다루는 학문.
 > 재료(무엇인가) → 성질(어떻게 거동하는가) → 공정(어떻게 만드는가)의 순서로 전개된다.
